@@ -26,6 +26,7 @@
 | [0230-kth-smallest-element-in-a-bst](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0297-serialize-and-deserialize-binary-tree) |
+| [0547-number-of-provinces](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0547-number-of-provinces) |
 | [0572-subtree-of-another-tree](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0572-subtree-of-another-tree) |
 | [1382-balance-a-binary-search-tree](https://github.com/VaishnaviMishra9/dsa-python/tree/master/1382-balance-a-binary-search-tree) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/VaishnaviMishra9/dsa-python/tree/master/1448-count-good-nodes-in-binary-tree) |
@@ -110,6 +111,7 @@
 | [0102-binary-tree-level-order-traversal](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0102-binary-tree-level-order-traversal) |
 | [0199-binary-tree-right-side-view](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0199-binary-tree-right-side-view) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0297-serialize-and-deserialize-binary-tree) |
+| [0547-number-of-provinces](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0547-number-of-provinces) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/VaishnaviMishra9/dsa-python/tree/master/1448-count-good-nodes-in-binary-tree) |
 ## Hash Table
 |  |
@@ -150,4 +152,12 @@
 |  |
 | ------- |
 | [0208-implement-trie-prefix-tree](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0208-implement-trie-prefix-tree) |
+## Union-Find
+|  |
+| ------- |
+| [0547-number-of-provinces](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0547-number-of-provinces) |
+## Graph Theory
+|  |
+| ------- |
+| [0547-number-of-provinces](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0547-number-of-provinces) |
 <!---LeetCode Topics End-->
