@@ -23,6 +23,7 @@
 | [0110-balanced-binary-tree](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0110-balanced-binary-tree) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0199-binary-tree-right-side-view](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0199-binary-tree-right-side-view) |
+| [0211-design-add-and-search-words-data-structure](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0211-design-add-and-search-words-data-structure) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0297-serialize-and-deserialize-binary-tree) |
@@ -66,6 +67,7 @@
 |  |
 | ------- |
 | [0208-implement-trie-prefix-tree](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0208-implement-trie-prefix-tree) |
+| [0211-design-add-and-search-words-data-structure](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0211-design-add-and-search-words-data-structure) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0572-subtree-of-another-tree](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0572-subtree-of-another-tree) |
 ## Hash Function
@@ -139,6 +141,7 @@
 |  |
 | ------- |
 | [0208-implement-trie-prefix-tree](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0208-implement-trie-prefix-tree) |
+| [0211-design-add-and-search-words-data-structure](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0211-design-add-and-search-words-data-structure) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0297-serialize-and-deserialize-binary-tree) |
 ## Dynamic Programming
 |  |
@@ -152,6 +155,7 @@
 |  |
 | ------- |
 | [0208-implement-trie-prefix-tree](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0208-implement-trie-prefix-tree) |
+| [0211-design-add-and-search-words-data-structure](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0211-design-add-and-search-words-data-structure) |
 ## Union-Find
 |  |
 | ------- |
