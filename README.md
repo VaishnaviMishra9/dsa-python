@@ -66,6 +66,7 @@
 ## String Matching
 |  |
 | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0208-implement-trie-prefix-tree](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0208-implement-trie-prefix-tree) |
 | [0211-design-add-and-search-words-data-structure](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0211-design-add-and-search-words-data-structure) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0297-serialize-and-deserialize-binary-tree) |
@@ -100,6 +101,7 @@
 ## Sliding Window
 |  |
 | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0003-longest-substring-without-repeating-characters) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/VaishnaviMishra9/dsa-python/tree/master/3411-maximum-subarray-with-equal-products) |
 ## Enumeration
 |  |
@@ -120,6 +122,7 @@
 ## Hash Table
 |  |
 | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0208-implement-trie-prefix-tree](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0208-implement-trie-prefix-tree) |
 | [3934-smallest-unique-subarray](https://github.com/VaishnaviMishra9/dsa-python/tree/master/3934-smallest-unique-subarray) |
