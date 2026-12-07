@@ -69,6 +69,7 @@
 | [0003-longest-substring-without-repeating-characters](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0208-implement-trie-prefix-tree](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0208-implement-trie-prefix-tree) |
 | [0211-design-add-and-search-words-data-structure](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0211-design-add-and-search-words-data-structure) |
+| [0212-word-search-ii](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0212-word-search-ii) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0572-subtree-of-another-tree](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0572-subtree-of-another-tree) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/VaishnaviMishra9/dsa-python/tree/master/3561-resulting-string-after-adjacent-removals) |
@@ -91,6 +92,7 @@
 | [0026-remove-duplicates-from-sorted-array](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0027-remove-element) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
+| [0212-word-search-ii](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0212-word-search-ii) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/VaishnaviMishra9/dsa-python/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3934-smallest-unique-subarray](https://github.com/VaishnaviMishra9/dsa-python/tree/master/3934-smallest-unique-subarray) |
 ## Math
@@ -163,6 +165,7 @@
 | ------- |
 | [0208-implement-trie-prefix-tree](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0208-implement-trie-prefix-tree) |
 | [0211-design-add-and-search-words-data-structure](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0211-design-add-and-search-words-data-structure) |
+| [0212-word-search-ii](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0212-word-search-ii) |
 ## Union-Find
 |  |
 | ------- |
@@ -175,4 +178,12 @@
 |  |
 | ------- |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/VaishnaviMishra9/dsa-python/tree/master/3561-resulting-string-after-adjacent-removals) |
+## Backtracking
+|  |
+| ------- |
+| [0212-word-search-ii](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0212-word-search-ii) |
+## Matrix
+|  |
+| ------- |
+| [0212-word-search-ii](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0212-word-search-ii) |
 <!---LeetCode Topics End-->
