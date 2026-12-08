@@ -54,6 +54,7 @@
 ## Greedy
 |  |
 | ------- |
+| [0860-lemonade-change](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0860-lemonade-change) |
 | [1382-balance-a-binary-search-tree](https://github.com/VaishnaviMishra9/dsa-python/tree/master/1382-balance-a-binary-search-tree) |
 ## Binary Search Tree
 |  |
@@ -93,6 +94,7 @@
 | [0027-remove-element](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0027-remove-element) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0212-word-search-ii](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0212-word-search-ii) |
+| [0860-lemonade-change](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0860-lemonade-change) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/VaishnaviMishra9/dsa-python/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3934-smallest-unique-subarray](https://github.com/VaishnaviMishra9/dsa-python/tree/master/3934-smallest-unique-subarray) |
 ## Math
