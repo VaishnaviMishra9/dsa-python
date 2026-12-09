@@ -60,6 +60,7 @@
 ## Greedy
 |  |
 | ------- |
+| [0045-jump-game-ii](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0055-jump-game) |
 | [0860-lemonade-change](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0860-lemonade-change) |
 | [1382-balance-a-binary-search-tree](https://github.com/VaishnaviMishra9/dsa-python/tree/master/1382-balance-a-binary-search-tree) |
@@ -99,6 +100,7 @@
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0027-remove-element) |
+| [0045-jump-game-ii](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0055-jump-game) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0212-word-search-ii](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0212-word-search-ii) |
@@ -165,6 +167,7 @@
 ## Dynamic Programming
 |  |
 | ------- |
+| [0045-jump-game-ii](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0055-jump-game) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0124-binary-tree-maximum-path-sum) |
 ## DP on Trees
