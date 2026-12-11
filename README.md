@@ -83,6 +83,7 @@
 | [0212-word-search-ii](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0212-word-search-ii) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0344-reverse-string](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0344-reverse-string) |
+| [0387-first-unique-character-in-a-string](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0387-first-unique-character-in-a-string) |
 | [0572-subtree-of-another-tree](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0572-subtree-of-another-tree) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/VaishnaviMishra9/dsa-python/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Hash Function
@@ -147,6 +148,7 @@
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0208-implement-trie-prefix-tree](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0208-implement-trie-prefix-tree) |
 | [0217-contains-duplicate](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0217-contains-duplicate) |
+| [0387-first-unique-character-in-a-string](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0387-first-unique-character-in-a-string) |
 | [3934-smallest-unique-subarray](https://github.com/VaishnaviMishra9/dsa-python/tree/master/3934-smallest-unique-subarray) |
 ## Rolling Hash
 |  |
@@ -218,4 +220,12 @@
 | ------- |
 | [0217-contains-duplicate](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0217-contains-duplicate) |
 | [0435-non-overlapping-intervals](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0435-non-overlapping-intervals) |
+## Queue
+|  |
+| ------- |
+| [0387-first-unique-character-in-a-string](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0387-first-unique-character-in-a-string) |
+## Counting
+|  |
+| ------- |
+| [0387-first-unique-character-in-a-string](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0387-first-unique-character-in-a-string) |
 <!---LeetCode Topics End-->
