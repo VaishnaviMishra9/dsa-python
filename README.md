@@ -68,6 +68,7 @@
 | [0435-non-overlapping-intervals](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0435-non-overlapping-intervals) |
 | [0860-lemonade-change](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0860-lemonade-change) |
 | [1382-balance-a-binary-search-tree](https://github.com/VaishnaviMishra9/dsa-python/tree/master/1382-balance-a-binary-search-tree) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/VaishnaviMishra9/dsa-python/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Binary Search Tree
 |  |
 | ------- |
@@ -116,12 +117,14 @@
 | [0435-non-overlapping-intervals](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0435-non-overlapping-intervals) |
 | [0860-lemonade-change](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0860-lemonade-change) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/VaishnaviMishra9/dsa-python/tree/master/3411-maximum-subarray-with-equal-products) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/VaishnaviMishra9/dsa-python/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3934-smallest-unique-subarray](https://github.com/VaishnaviMishra9/dsa-python/tree/master/3934-smallest-unique-subarray) |
 ## Math
 |  |
 | ------- |
 | [3360-stone-removal-game](https://github.com/VaishnaviMishra9/dsa-python/tree/master/3360-stone-removal-game) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/VaishnaviMishra9/dsa-python/tree/master/3411-maximum-subarray-with-equal-products) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/VaishnaviMishra9/dsa-python/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Sliding Window
 |  |
 | ------- |
@@ -224,6 +227,7 @@
 | ------- |
 | [0217-contains-duplicate](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0217-contains-duplicate) |
 | [0435-non-overlapping-intervals](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0435-non-overlapping-intervals) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/VaishnaviMishra9/dsa-python/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Queue
 |  |
 | ------- |
