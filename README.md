@@ -115,6 +115,7 @@
 | [0212-word-search-ii](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0212-word-search-ii) |
 | [0217-contains-duplicate](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0217-contains-duplicate) |
 | [0435-non-overlapping-intervals](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0435-non-overlapping-intervals) |
+| [0628-maximum-product-of-three-numbers](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0628-maximum-product-of-three-numbers) |
 | [0860-lemonade-change](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0860-lemonade-change) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/VaishnaviMishra9/dsa-python/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/VaishnaviMishra9/dsa-python/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
@@ -122,6 +123,7 @@
 ## Math
 |  |
 | ------- |
+| [0628-maximum-product-of-three-numbers](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0628-maximum-product-of-three-numbers) |
 | [3360-stone-removal-game](https://github.com/VaishnaviMishra9/dsa-python/tree/master/3360-stone-removal-game) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/VaishnaviMishra9/dsa-python/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/VaishnaviMishra9/dsa-python/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
@@ -227,6 +229,7 @@
 | ------- |
 | [0217-contains-duplicate](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0217-contains-duplicate) |
 | [0435-non-overlapping-intervals](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0435-non-overlapping-intervals) |
+| [0628-maximum-product-of-three-numbers](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0628-maximum-product-of-three-numbers) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/VaishnaviMishra9/dsa-python/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Queue
 |  |
