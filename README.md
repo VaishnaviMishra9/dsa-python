@@ -89,6 +89,7 @@
 | [0344-reverse-string](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0344-reverse-string) |
 | [0387-first-unique-character-in-a-string](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0387-first-unique-character-in-a-string) |
 | [0572-subtree-of-another-tree](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0572-subtree-of-another-tree) |
+| [1844-replace-all-digits-with-characters](https://github.com/VaishnaviMishra9/dsa-python/tree/master/1844-replace-all-digits-with-characters) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/VaishnaviMishra9/dsa-python/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Hash Function
 |  |
