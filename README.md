@@ -67,6 +67,7 @@
 | [0055-jump-game](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0055-jump-game) |
 | [0435-non-overlapping-intervals](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0435-non-overlapping-intervals) |
 | [0860-lemonade-change](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0860-lemonade-change) |
+| [0976-largest-perimeter-triangle](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0976-largest-perimeter-triangle) |
 | [1382-balance-a-binary-search-tree](https://github.com/VaishnaviMishra9/dsa-python/tree/master/1382-balance-a-binary-search-tree) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/VaishnaviMishra9/dsa-python/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Binary Search Tree
@@ -118,6 +119,7 @@
 | [0435-non-overlapping-intervals](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0435-non-overlapping-intervals) |
 | [0628-maximum-product-of-three-numbers](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0628-maximum-product-of-three-numbers) |
 | [0860-lemonade-change](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0860-lemonade-change) |
+| [0976-largest-perimeter-triangle](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0976-largest-perimeter-triangle) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/VaishnaviMishra9/dsa-python/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/VaishnaviMishra9/dsa-python/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3934-smallest-unique-subarray](https://github.com/VaishnaviMishra9/dsa-python/tree/master/3934-smallest-unique-subarray) |
@@ -125,6 +127,7 @@
 |  |
 | ------- |
 | [0628-maximum-product-of-three-numbers](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0628-maximum-product-of-three-numbers) |
+| [0976-largest-perimeter-triangle](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0976-largest-perimeter-triangle) |
 | [3360-stone-removal-game](https://github.com/VaishnaviMishra9/dsa-python/tree/master/3360-stone-removal-game) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/VaishnaviMishra9/dsa-python/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/VaishnaviMishra9/dsa-python/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
@@ -231,6 +234,7 @@
 | [0217-contains-duplicate](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0217-contains-duplicate) |
 | [0435-non-overlapping-intervals](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0435-non-overlapping-intervals) |
 | [0628-maximum-product-of-three-numbers](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0628-maximum-product-of-three-numbers) |
+| [0976-largest-perimeter-triangle](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0976-largest-perimeter-triangle) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/VaishnaviMishra9/dsa-python/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Queue
 |  |
@@ -240,4 +244,12 @@
 |  |
 | ------- |
 | [0387-first-unique-character-in-a-string](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0387-first-unique-character-in-a-string) |
+## Quicksort
+|  |
+| ------- |
+| [0976-largest-perimeter-triangle](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0976-largest-perimeter-triangle) |
+## Polygons
+|  |
+| ------- |
+| [0976-largest-perimeter-triangle](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0976-largest-perimeter-triangle) |
 <!---LeetCode Topics End-->
