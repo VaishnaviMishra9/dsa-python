@@ -120,6 +120,7 @@
 | [0628-maximum-product-of-three-numbers](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0628-maximum-product-of-three-numbers) |
 | [0860-lemonade-change](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0860-lemonade-change) |
 | [0976-largest-perimeter-triangle](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0976-largest-perimeter-triangle) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/VaishnaviMishra9/dsa-python/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/VaishnaviMishra9/dsa-python/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/VaishnaviMishra9/dsa-python/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3934-smallest-unique-subarray](https://github.com/VaishnaviMishra9/dsa-python/tree/master/3934-smallest-unique-subarray) |
@@ -195,6 +196,7 @@
 | [0055-jump-game](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0055-jump-game) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0435-non-overlapping-intervals](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0435-non-overlapping-intervals) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/VaishnaviMishra9/dsa-python/tree/master/2088-count-fertile-pyramids-in-a-land) |
 ## DP on Trees
 |  |
 | ------- |
@@ -228,6 +230,7 @@
 |  |
 | ------- |
 | [0212-word-search-ii](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0212-word-search-ii) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/VaishnaviMishra9/dsa-python/tree/master/2088-count-fertile-pyramids-in-a-land) |
 ## Sorting
 |  |
 | ------- |
