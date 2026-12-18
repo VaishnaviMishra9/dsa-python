@@ -124,6 +124,7 @@
 | [1992-find-all-groups-of-farmland](https://github.com/VaishnaviMishra9/dsa-python/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/VaishnaviMishra9/dsa-python/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/VaishnaviMishra9/dsa-python/tree/master/3411-maximum-subarray-with-equal-products) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/VaishnaviMishra9/dsa-python/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/VaishnaviMishra9/dsa-python/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/VaishnaviMishra9/dsa-python/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/VaishnaviMishra9/dsa-python/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
@@ -203,6 +204,7 @@
 | [0124-binary-tree-maximum-path-sum](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0435-non-overlapping-intervals](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0435-non-overlapping-intervals) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/VaishnaviMishra9/dsa-python/tree/master/2088-count-fertile-pyramids-in-a-land) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/VaishnaviMishra9/dsa-python/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/VaishnaviMishra9/dsa-python/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## DP on Trees
 |  |
@@ -263,4 +265,12 @@
 |  |
 | ------- |
 | [0976-largest-perimeter-triangle](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0976-largest-perimeter-triangle) |
+## Prefix Sum
+|  |
+| ------- |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/VaishnaviMishra9/dsa-python/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Li Chao Tree
+|  |
+| ------- |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/VaishnaviMishra9/dsa-python/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 <!---LeetCode Topics End-->
