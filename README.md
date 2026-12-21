@@ -122,6 +122,7 @@
 | [0628-maximum-product-of-three-numbers](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0628-maximum-product-of-three-numbers) |
 | [0860-lemonade-change](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0860-lemonade-change) |
 | [0976-largest-perimeter-triangle](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0976-largest-perimeter-triangle) |
+| [1046-last-stone-weight](https://github.com/VaishnaviMishra9/dsa-python/tree/master/1046-last-stone-weight) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/VaishnaviMishra9/dsa-python/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/VaishnaviMishra9/dsa-python/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/VaishnaviMishra9/dsa-python/tree/master/2088-count-fertile-pyramids-in-a-land) |
@@ -276,4 +277,8 @@
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/VaishnaviMishra9/dsa-python/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [1046-last-stone-weight](https://github.com/VaishnaviMishra9/dsa-python/tree/master/1046-last-stone-weight) |
 <!---LeetCode Topics End-->
