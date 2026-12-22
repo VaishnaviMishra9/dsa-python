@@ -60,6 +60,7 @@
 |  |
 | ------- |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
+| [0973-k-closest-points-to-origin](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0973-k-closest-points-to-origin) |
 | [1382-balance-a-binary-search-tree](https://github.com/VaishnaviMishra9/dsa-python/tree/master/1382-balance-a-binary-search-tree) |
 ## Greedy
 |  |
@@ -121,6 +122,7 @@
 | [0435-non-overlapping-intervals](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0435-non-overlapping-intervals) |
 | [0628-maximum-product-of-three-numbers](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0628-maximum-product-of-three-numbers) |
 | [0860-lemonade-change](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0860-lemonade-change) |
+| [0973-k-closest-points-to-origin](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0973-k-closest-points-to-origin) |
 | [0976-largest-perimeter-triangle](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0976-largest-perimeter-triangle) |
 | [1046-last-stone-weight](https://github.com/VaishnaviMishra9/dsa-python/tree/master/1046-last-stone-weight) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/VaishnaviMishra9/dsa-python/tree/master/1961-check-if-string-is-a-prefix-of-array) |
@@ -136,6 +138,7 @@
 |  |
 | ------- |
 | [0628-maximum-product-of-three-numbers](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0628-maximum-product-of-three-numbers) |
+| [0973-k-closest-points-to-origin](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0973-k-closest-points-to-origin) |
 | [0976-largest-perimeter-triangle](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0976-largest-perimeter-triangle) |
 | [3360-stone-removal-game](https://github.com/VaishnaviMishra9/dsa-python/tree/master/3360-stone-removal-game) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/VaishnaviMishra9/dsa-python/tree/master/3411-maximum-subarray-with-equal-products) |
@@ -251,6 +254,7 @@
 | [0217-contains-duplicate](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0217-contains-duplicate) |
 | [0435-non-overlapping-intervals](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0435-non-overlapping-intervals) |
 | [0628-maximum-product-of-three-numbers](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0628-maximum-product-of-three-numbers) |
+| [0973-k-closest-points-to-origin](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0973-k-closest-points-to-origin) |
 | [0976-largest-perimeter-triangle](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0976-largest-perimeter-triangle) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/VaishnaviMishra9/dsa-python/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Queue
@@ -280,5 +284,18 @@
 ## Heap (Priority Queue)
 |  |
 | ------- |
+| [0973-k-closest-points-to-origin](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0973-k-closest-points-to-origin) |
 | [1046-last-stone-weight](https://github.com/VaishnaviMishra9/dsa-python/tree/master/1046-last-stone-weight) |
+## Geometry
+|  |
+| ------- |
+| [0973-k-closest-points-to-origin](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0973-k-closest-points-to-origin) |
+## Quickselect
+|  |
+| ------- |
+| [0973-k-closest-points-to-origin](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0973-k-closest-points-to-origin) |
+## K-D Tree
+|  |
+| ------- |
+| [0973-k-closest-points-to-origin](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0973-k-closest-points-to-origin) |
 <!---LeetCode Topics End-->
