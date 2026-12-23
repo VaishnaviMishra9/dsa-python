@@ -116,6 +116,7 @@
 | [0027-remove-element](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0027-remove-element) |
 | [0045-jump-game-ii](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0055-jump-game) |
+| [0078-subsets](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0078-subsets) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0212-word-search-ii](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0212-word-search-ii) |
 | [0217-contains-duplicate](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0217-contains-duplicate) |
@@ -241,6 +242,7 @@
 ## Backtracking
 |  |
 | ------- |
+| [0078-subsets](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0078-subsets) |
 | [0212-word-search-ii](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0212-word-search-ii) |
 ## Matrix
 |  |
@@ -298,4 +300,8 @@
 |  |
 | ------- |
 | [0973-k-closest-points-to-origin](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0973-k-closest-points-to-origin) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0078-subsets](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0078-subsets) |
 <!---LeetCode Topics End-->
