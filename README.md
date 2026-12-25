@@ -140,6 +140,7 @@
 ## Math
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0319-bulb-switcher) |
 | [0628-maximum-product-of-three-numbers](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0628-maximum-product-of-three-numbers) |
 | [0672-bulb-switcher-ii](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0672-bulb-switcher-ii) |
 | [0973-k-closest-points-to-origin](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0973-k-closest-points-to-origin) |
@@ -310,4 +311,8 @@
 | ------- |
 | [0078-subsets](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0078-subsets) |
 | [0672-bulb-switcher-ii](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0672-bulb-switcher-ii) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
