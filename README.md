@@ -35,6 +35,7 @@
 | [0543-diameter-of-binary-tree](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0543-diameter-of-binary-tree) |
 | [0547-number-of-provinces](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0547-number-of-provinces) |
 | [0572-subtree-of-another-tree](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0572-subtree-of-another-tree) |
+| [0672-bulb-switcher-ii](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0672-bulb-switcher-ii) |
 | [1382-balance-a-binary-search-tree](https://github.com/VaishnaviMishra9/dsa-python/tree/master/1382-balance-a-binary-search-tree) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/VaishnaviMishra9/dsa-python/tree/master/1448-count-good-nodes-in-binary-tree) |
 | [1992-find-all-groups-of-farmland](https://github.com/VaishnaviMishra9/dsa-python/tree/master/1992-find-all-groups-of-farmland) |
@@ -140,6 +141,7 @@
 |  |
 | ------- |
 | [0628-maximum-product-of-three-numbers](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0628-maximum-product-of-three-numbers) |
+| [0672-bulb-switcher-ii](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0672-bulb-switcher-ii) |
 | [0973-k-closest-points-to-origin](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0973-k-closest-points-to-origin) |
 | [0976-largest-perimeter-triangle](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0976-largest-perimeter-triangle) |
 | [3360-stone-removal-game](https://github.com/VaishnaviMishra9/dsa-python/tree/master/3360-stone-removal-game) |
@@ -166,6 +168,7 @@
 | [0199-binary-tree-right-side-view](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0199-binary-tree-right-side-view) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0547-number-of-provinces](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0547-number-of-provinces) |
+| [0672-bulb-switcher-ii](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0672-bulb-switcher-ii) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/VaishnaviMishra9/dsa-python/tree/master/1448-count-good-nodes-in-binary-tree) |
 | [1992-find-all-groups-of-farmland](https://github.com/VaishnaviMishra9/dsa-python/tree/master/1992-find-all-groups-of-farmland) |
 ## Hash Table
@@ -306,4 +309,5 @@
 |  |
 | ------- |
 | [0078-subsets](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0078-subsets) |
+| [0672-bulb-switcher-ii](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0672-bulb-switcher-ii) |
 <!---LeetCode Topics End-->
