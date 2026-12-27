@@ -4,6 +4,7 @@
 ## Tree
 |  |
 | ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0094-binary-tree-inorder-traversal) |
 | [0098-validate-binary-search-tree](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0098-validate-binary-search-tree) |
 | [0102-binary-tree-level-order-traversal](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0102-binary-tree-level-order-traversal) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
@@ -22,6 +23,7 @@
 ## Depth-First Search
 |  |
 | ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0094-binary-tree-inorder-traversal) |
 | [0098-validate-binary-search-tree](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0098-validate-binary-search-tree) |
 | [0110-balanced-binary-tree](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0110-balanced-binary-tree) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0124-binary-tree-maximum-path-sum) |
@@ -42,6 +44,7 @@
 ## Binary Tree
 |  |
 | ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0094-binary-tree-inorder-traversal) |
 | [0098-validate-binary-search-tree](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0098-validate-binary-search-tree) |
 | [0102-binary-tree-level-order-traversal](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0102-binary-tree-level-order-traversal) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
@@ -244,6 +247,7 @@
 ## Stack
 |  |
 | ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0094-binary-tree-inorder-traversal) |
 | [0144-binary-tree-preorder-traversal](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0145-binary-tree-postorder-traversal) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/VaishnaviMishra9/dsa-python/tree/master/3561-resulting-string-after-adjacent-removals) |
