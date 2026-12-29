@@ -124,6 +124,7 @@
 | [0027-remove-element](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0027-remove-element) |
 | [0039-combination-sum](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0039-combination-sum) |
 | [0045-jump-game-ii](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0045-jump-game-ii) |
+| [0046-permutations](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0046-permutations) |
 | [0055-jump-game](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0055-jump-game) |
 | [0078-subsets](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0078-subsets) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
@@ -261,6 +262,7 @@
 |  |
 | ------- |
 | [0039-combination-sum](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0039-combination-sum) |
+| [0046-permutations](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0046-permutations) |
 | [0078-subsets](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0078-subsets) |
 | [0212-word-search-ii](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0212-word-search-ii) |
 ## Matrix
