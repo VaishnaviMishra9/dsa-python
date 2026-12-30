@@ -102,6 +102,7 @@
 | [0572-subtree-of-another-tree](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0572-subtree-of-another-tree) |
 | [1844-replace-all-digits-with-characters](https://github.com/VaishnaviMishra9/dsa-python/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/VaishnaviMishra9/dsa-python/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/VaishnaviMishra9/dsa-python/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/VaishnaviMishra9/dsa-python/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Hash Function
 |  |
@@ -139,6 +140,7 @@
 | [1046-last-stone-weight](https://github.com/VaishnaviMishra9/dsa-python/tree/master/1046-last-stone-weight) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/VaishnaviMishra9/dsa-python/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/VaishnaviMishra9/dsa-python/tree/master/1992-find-all-groups-of-farmland) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/VaishnaviMishra9/dsa-python/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/VaishnaviMishra9/dsa-python/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/VaishnaviMishra9/dsa-python/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/VaishnaviMishra9/dsa-python/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
@@ -192,6 +194,7 @@
 | [0208-implement-trie-prefix-tree](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0208-implement-trie-prefix-tree) |
 | [0217-contains-duplicate](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0217-contains-duplicate) |
 | [0387-first-unique-character-in-a-string](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0387-first-unique-character-in-a-string) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/VaishnaviMishra9/dsa-python/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3842-toggle-light-bulbs](https://github.com/VaishnaviMishra9/dsa-python/tree/master/3842-toggle-light-bulbs) |
 | [3934-smallest-unique-subarray](https://github.com/VaishnaviMishra9/dsa-python/tree/master/3934-smallest-unique-subarray) |
 ## Rolling Hash
@@ -290,6 +293,7 @@
 |  |
 | ------- |
 | [0387-first-unique-character-in-a-string](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0387-first-unique-character-in-a-string) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/VaishnaviMishra9/dsa-python/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Quicksort
 |  |
 | ------- |
