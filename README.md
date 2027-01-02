@@ -100,6 +100,7 @@
 | [0344-reverse-string](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0344-reverse-string) |
 | [0387-first-unique-character-in-a-string](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0387-first-unique-character-in-a-string) |
 | [0572-subtree-of-another-tree](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0572-subtree-of-another-tree) |
+| [1796-second-largest-digit-in-a-string](https://github.com/VaishnaviMishra9/dsa-python/tree/master/1796-second-largest-digit-in-a-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/VaishnaviMishra9/dsa-python/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/VaishnaviMishra9/dsa-python/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/VaishnaviMishra9/dsa-python/tree/master/2053-kth-distinct-string-in-an-array) |
@@ -194,6 +195,7 @@
 | [0208-implement-trie-prefix-tree](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0208-implement-trie-prefix-tree) |
 | [0217-contains-duplicate](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0217-contains-duplicate) |
 | [0387-first-unique-character-in-a-string](https://github.com/VaishnaviMishra9/dsa-python/tree/master/0387-first-unique-character-in-a-string) |
+| [1796-second-largest-digit-in-a-string](https://github.com/VaishnaviMishra9/dsa-python/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/VaishnaviMishra9/dsa-python/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3842-toggle-light-bulbs](https://github.com/VaishnaviMishra9/dsa-python/tree/master/3842-toggle-light-bulbs) |
 | [3934-smallest-unique-subarray](https://github.com/VaishnaviMishra9/dsa-python/tree/master/3934-smallest-unique-subarray) |
